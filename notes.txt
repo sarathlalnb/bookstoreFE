@@ -1,0 +1,62 @@
+
+global state manage
+
+ context API - create context, useContext
+
+
+1. file
+2. creates a function :- state to manage globally
+3. export that function
+4. provide APP (wrap APP with that fn)
+5. since we wraps app with that fn, 
+we gets app as arg in the fn, 
+we need to provide the state to the whole app, so we created a context using createContext , 
+then we need to pass this context to the app using the fn, so we have returned the context in that fn . The state that should be managed globally is passed as values to the context
+
+
+
+
+-----------------------------------------------
+
+State  :- data inside a component
+
+Props  :- Trafsering of state from one component to another
+
+PropsDrilling :- ?? problem, to avoid Props PropsDrilling
+
+
+-----
+context API
+
+context api allows sharing data between components without passing props at every level. It avoids  PropsDrilling
+
+3 Core Concepts 
+
+    1. createContext()
+        -> this creates a container(box)
+        -> It will hold shared data
+    2. provider
+        -> Provider shares data
+        -> value is the shared data
+        -> Any component inside can access it.
+    3. useContext()
+        -> hook
+        -> reads data
+        
+
+----
+
+Working
+
+1. React keeps a component tree.
+2. Provider stores value in the tree.
+3. Components inside can access it.
+4. When value changes -> all consumers re-render
+
+
+use 
+
+theme
+authentication
+language
+global settings 

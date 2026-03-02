@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+@import "tailwindcss";
+
+#home {
+  background-image: url(https://images.unsplash.com/photo-1532012197267-da84d127e765?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Ym9va3xlbnwwfHwwfHx8MA%3D%3D);
+  height: 700px;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+#loginBG{
+    background-image: url(https://images.unsplash.com/photo-1610072175216-df383b91b89d?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  height: 100vh;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+#box {
+  width: 330px;
+  height: 450px;
+  border: 1px, solid, rgb(205, 205, 205);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+
+#box2 {
+  width: 450px;
+  height: 450px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#Cimg {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
